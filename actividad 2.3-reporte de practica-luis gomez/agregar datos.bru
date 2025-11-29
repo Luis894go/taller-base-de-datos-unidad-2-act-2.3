@@ -1,0 +1,23 @@
+meta {
+  name: agregar datos
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:3000/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Daniel",
+    "email": "daniel@gmail.com"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
